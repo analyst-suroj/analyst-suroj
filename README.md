@@ -16,7 +16,11 @@ I'm a Business Analytics student interested in Business Intelligence, data-drive
 **Now.** Learning SQL, strengthening my Business Intelligence skills, and building practical analytics projects.
 
 Index
-<p align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="./assets/swiss-index-dark.svg"> <img alt="Index: 12 repositories, 3 selected projects, 4 certificates, 1 internship. Tools: SQL (MySQL), Python (Pandas, NumPy), Excel, Power BI and DAX, IBM Cognos, GitHub. Certificates: Deloitte Data Analytics Job Simulation (Forage), and DataCamp courses in Power BI, DAX and Python. Timeline from May 2025 to 2026." src="./assets/swiss-index-light.svg" width="100%"> </picture> </p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/swiss-index-dark.svg">
+  <img alt="Index of the last twelve months: 1,991 contributions, 256 active days, longest streak 21 days, best day 21, 3,673 stars, 1,830 followers, on GitHub since 2014. Languages: Rust 41%, TypeScript 24%, Go 16%, C 9%, Python 6%. Contributions per month: DEC 252, JAN 110, FEB 202, MAR 188, APR 88, MAY 189, JUN 312, JUL 175, AUG 55, SEP 132, OCT 132, NOV 156." src="./assets/swiss-index-light.svg" width="100%">
+</picture>
 
 <details>
 <summary><sub>Key</sub></summary>
