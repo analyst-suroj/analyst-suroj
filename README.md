@@ -15,14 +15,8 @@ I'm a Business Analytics student interested in Business Intelligence, data-drive
 
 **Now.** Learning SQL, strengthening my Business Intelligence skills, and building practical analytics projects.
 
-#### Index
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/swiss-index-dark.svg">
-  <img alt="Business Analytics portfolio index featuring SQL, Python, Power BI, Excel, and data analysis projects." src="./assets/swiss-index-light.svg" width="100%">
-</picture>
-</p>
+Index
+<p align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="./assets/swiss-index-dark.svg"> <img alt="Index: 12 repositories, 3 selected projects, 4 certificates, 1 internship. Tools: SQL (MySQL), Python (Pandas, NumPy), Excel, Power BI and DAX, IBM Cognos, GitHub. Certificates: Deloitte Data Analytics Job Simulation (Forage), and DataCamp courses in Power BI, DAX and Python. Timeline from May 2025 to 2026." src="./assets/swiss-index-light.svg" width="100%"> </picture> </p>
 
 <details>
 <summary><sub>Key</sub></summary>
