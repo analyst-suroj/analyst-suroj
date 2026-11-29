@@ -19,7 +19,8 @@ Index
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/swiss-index-dark.svg">
-  <img alt="Index of the last twelve months: 1,991 contributions, 256 active days, longest streak 21 days, best day 21, 3,673 stars, 1,830 followers, on GitHub since 2014. Languages: Rust 41%, TypeScript 24%, Go 16%, C 9%, Python 6%. Contributions per month: DEC 252, JAN 110, FEB 202, MAR 188, APR 88, MAY 189, JUN 312, JUL 175, AUG 55, SEP 132, OCT 132, NOV 156." src="./assets/swiss-index-light.svg" width="100%">
+  <img alt="Index: 12 repositories, 3 selected projects, 4 certificates, 1 internship, 6 tools." src="./assets/swiss-index-light.svg" width="100%">
+</p> src="./assets/swiss-index-light.svg" width="100%">
 </picture>
 
 <details>
