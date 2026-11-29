@@ -9,7 +9,7 @@
 Aspiring Business &amp; BI Analyst  
 Aspiring Business &amp; BI Analyst  .  Turning Data into  Business Insights
 
-<p><a href="https://example.com/"><img src="./assets/links/website.svg" alt="example.com" height="28"></a> <a href="mailto:surojkarmakar.office@gmail.com"><img src="./assets/links/email.svg" alt="surojkarmakar.office@gmail.com" height="28"></a></p>
+<p> <a href="mailto:surojkarmakar.office@gmail.com"><img src="./assets/links/email.svg" alt="surojkarmakar.office@gmail.com" height="28"></a></p>
 
 I'm a Business Analytics student interested in Business Intelligence, data-driven decision-making, and solving real-world business problems. I work with SQL, Power BI, Excel, and Python to explore data, build dashboards, and turn raw information into meaningful insights.
 
